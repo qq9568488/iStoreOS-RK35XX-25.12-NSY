@@ -19,8 +19,8 @@ cp -a $GITHUB_WORKSPACE/configfiles/etc/* package/base-files/files/etc/
 
 # 追加自定义内核配置项
 echo "CONFIG_PSI=y
-CONFIG_KPROBES=y" >> target/linux/rockchip/armv8/config-6.6
-cat "${GITHUB_WORKSPACE}/configfiles/config-6.6-mtkwifi.local" >> target/linux/rockchip/armv8/config-6.6
+CONFIG_KPROBES=y" >> target/linux/rockchip/armv8/config-6.12
+cat "${GITHUB_WORKSPACE}/configfiles/config-6.6-mtkwifi.local" >> target/linux/rockchip/armv8/config-6.12
 
 
 # 集成CPU性能跑分脚本
